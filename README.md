@@ -56,8 +56,7 @@ Se recomienda utilizar un entorno con GPU para acelerar el procesamiento del ví
 
 El notebook instala las principales dependencias automáticamente:
 
-```bash
-pip install -U ultralytics supervision ffmpeg-python
+'pip install -U ultralytics supervision ffmpeg-python'
 
 Entre las principales librerías utilizadas se encuentran:
 
@@ -68,7 +67,7 @@ Entre las principales librerías utilizadas se encuentran:
 * NumPy
 * Matplotlib
 
-Pasos
+## Pasos
 
 1. Abrir Proyecto_Imagen.ipynb en Google Colab.
 2. Activar una GPU desde la configuración del entorno de ejecución.
@@ -76,7 +75,7 @@ Pasos
 4. Ejecutar las celdas del notebook en orden.
 5. Obtener el vídeo procesado y las visualizaciones generadas por el sistema.
 
-Resultados
+## Resultados
 
 El sistema permite obtener:
 
@@ -87,7 +86,7 @@ El sistema permite obtener:
 * Mapas de calor de ocupación.
 * Representación táctica 2D.
 
-Limitaciones
+## Limitaciones
 
 Durante las pruebas se observaron algunas limitaciones:
 
@@ -96,7 +95,7 @@ Durante las pruebas se observaron algunas limitaciones:
 * La proyección 2D del campo es aproximada y no utiliza una homografía real.
 * La detección del balón presenta mayores dificultades debido a su reducido tamaño y movimiento.
 
-Posibles mejoras
+## Posibles mejoras
 
 Como posibles mejoras futuras se plantean:
 
