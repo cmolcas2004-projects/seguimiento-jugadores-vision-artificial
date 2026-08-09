@@ -58,3 +58,49 @@ El notebook instala las principales dependencias automáticamente:
 
 ```bash
 pip install -U ultralytics supervision ffmpeg-python
+
+Entre las principales librerías utilizadas se encuentran:
+
+* Ultralytics YOLO
+* Supervision
+* OpenCV
+* PyTorch
+* NumPy
+* Matplotlib
+
+Pasos
+
+1. Abrir Proyecto_Imagen.ipynb en Google Colab.
+2. Activar una GPU desde la configuración del entorno de ejecución.
+3. Cargar el vídeo de entrada.
+4. Ejecutar las celdas del notebook en orden.
+5. Obtener el vídeo procesado y las visualizaciones generadas por el sistema.
+
+Resultados
+
+El sistema permite obtener:
+
+* Detecciones de jugadores y balón.
+* Identificación y seguimiento de jugadores.
+* Clasificación de los jugadores por equipos.
+* Trayectorias de movimiento.
+* Mapas de calor de ocupación.
+* Representación táctica 2D.
+
+Limitaciones
+
+Durante las pruebas se observaron algunas limitaciones:
+
+* Los cambios de iluminación pueden afectar a la clasificación por color.
+* Las oclusiones entre jugadores pueden provocar pérdidas temporales del tracking.
+* La proyección 2D del campo es aproximada y no utiliza una homografía real.
+* La detección del balón presenta mayores dificultades debido a su reducido tamaño y movimiento.
+
+Posibles mejoras
+
+Como posibles mejoras futuras se plantean:
+
+* Homografía automática del terreno de juego.
+* Reidentificación avanzada de jugadores.
+* Clasificación de equipos mediante redes neuronales.
+* Detección de eventos deportivos como pases, tiros o posesión.
